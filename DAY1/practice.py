@@ -19,8 +19,16 @@ price = 1500
 amount = 18000
 # print(amount > 20000)
 
-product = ["Laptop", "Mouse", "Phone", "Keyboard",]
+product = ["Laptop", "Mouse", "Phone", "Keyboard", "Monitor","CPU"]
 amounts = [55000,1200, 20000, 1500]
+# print(product[0], product[4])
+# print(product[1::2])      #IT will print the item start from index 1 takes gap of 2 and print 2nd item
+
+#print(product[::2])  #It will print element starts from index 0 and skip 1 element then prints next one means 2nd one
+
+#print(product[::-1]) # It will reverse the array
+
+# product.append("Headphone")
 
 # print(product[0])
 # print(product[-1])
@@ -28,13 +36,15 @@ amounts = [55000,1200, 20000, 1500]
 # print(len(product))
 
 
-product.append("Monitor")
-product.remove("Mouse")
-product[0] = "Gaming Laptop"
-print("Phone" in product)
+# product.append("Monitor")
+# product.remove("Mouse")
+# product[0] = "Gaming Laptop"
+# print("Phone" in product)
 
 
-print(sum(amount))
-print(max(amount), min(amounts))
-print(sorted(amount))
-print(sorted(amount,reverse=True))
+# print(sum(amount))
+# print(max(amount), min(amounts))
+# print(sorted(amount))
+# print(sorted(amount,reverse=True))
+
+
